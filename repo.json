@@ -1,6 +1,6 @@
 {
   "name": "Terminus27",
-  "description": "Experimental package catalog for Terminus research and iOS 27 customization.",
+  "description": "Experimental PureDKS package catalog for Terminus-related research and iOS 27 customization. Package compatibility is documented individually and is not implied by repository availability.",
   "icon": "icon.png",
   "categorized": true,
   "accent": "#39BFFF",
@@ -11,8 +11,8 @@
       "bundleid": "com.macc0re.terminus27.repository-test",
       "author": "Mac.Core",
       "version": "0.1.0",
-      "description": "A metadata-only package used to verify repository loading in PureKFD.",
-      "long_description": "This is a catalog integration test. It is intentionally non-installable and does not contain an exploit, system modification, payload, or executable tweak. Its purpose is to verify that PureKFD can load the repository, display package metadata, and open the package details page.",
+      "description": "Metadata-only catalog test. Not installable and contains no executable payload.",
+      "long_description": "Terminus27 Repository Test is an integration entry used to verify that PureDKS can load this repository and display package details. It contains metadata only: no exploit, executable code, payload, installer, or system modification. It is intentionally disabled and is not intended to be installed. Its presence does not indicate that Terminus or any package is compatible with a particular device or iOS/iPadOS version.",
       "category": "Testing",
       "hasprefs": false,
       "disabled": true
