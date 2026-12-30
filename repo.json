@@ -1,0 +1,21 @@
+{
+  "name": "Terminus27",
+  "description": "Experimental package catalog for Terminus research and iOS 27 customization.",
+  "icon": "icon.png",
+  "categorized": true,
+  "accent": "#39BFFF",
+  "defaultRowAccent": "#1678A8",
+  "packages": [
+    {
+      "name": "Terminus27 Repository Test",
+      "bundleid": "com.macc0re.terminus27.repository-test",
+      "author": "Mac.Core",
+      "version": "0.1.0",
+      "description": "A metadata-only package used to verify repository loading in PureKFD.",
+      "long_description": "This is a catalog integration test. It is intentionally non-installable and does not contain an exploit, system modification, payload, or executable tweak. Its purpose is to verify that PureKFD can load the repository, display package metadata, and open the package details page.",
+      "category": "Testing",
+      "hasprefs": false,
+      "disabled": true
+    }
+  ]
+}
