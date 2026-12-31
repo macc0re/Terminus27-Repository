@@ -38,7 +38,7 @@ This entry is metadata only. It is not an exploit, installer, or functional twea
 
 - Establish and validate repository metadata.
 - Add clear package descriptions, version information, and compatibility notes.
-- Add original Terminus27 branding and a valid repository icon.
+- Original Terminus27 branding and repository icon: added.
 - Publish package entries only when their purpose and requirements can be documented accurately.
 
 ## Disclaimer
